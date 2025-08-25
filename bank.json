@@ -1,0 +1,19 @@
+[
+    {
+        "id": "AC001",
+        "name": "john",
+        "balance": 11000.0,
+        "transactions": [
+            "Account created with balance 1000.0",
+            "Deposited 10000.0"
+        ]
+    },
+    {
+        "id": "AC002",
+        "name": "pandu",
+        "balance": 2000.0,
+        "transactions": [
+            "Account created with balance 2000.0"
+        ]
+    }
+]
